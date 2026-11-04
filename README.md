@@ -6,6 +6,7 @@
 
 <p>
   <a href="https://www.linkedin.com/in/piyushdave30/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://piyushdave30.github.io/"><img src="https://img.shields.io/badge/Website-Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
   <a href="https://public.tableau.com/app/profile/piyushdave/vizzes"><img src="https://img.shields.io/badge/Tableau-Public-E97627?style=for-the-badge&logo=tableau&logoColor=white"/></a>
   <a href="mailto:piyushdave3008@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://github.com/PiyushDave30"><img src="https://img.shields.io/badge/GitHub-PiyushDave30-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
